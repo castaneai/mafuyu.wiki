@@ -7,7 +7,7 @@ Welcome to the mafuyu wiki!
 - 複数の post をまとめた list をつくれる
 - JSON API server
 - （できれば） gRPC も
-- gcp (appengine + cloud storage + cloud datastore) で動かす予定だが、gcp以外に差し替えもできるように外側は interface にしておく
+- （できれば） gcp (appengine + cloud storage + cloud datastore) で動かす予定だが、gcp以外に差し替えもできるように外側は interface にしておく
 
 ## Post interface
 外部バイナリへの参照はすべて url とする
