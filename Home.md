@@ -9,6 +9,7 @@ Welcome to the mafuyu wiki!
 - （できれば） gRPC も
 
 ## Post interface
+外部バイナリへの参照はすべて url とする
 
 - id
 - metadata
