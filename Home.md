@@ -2,8 +2,9 @@ Welcome to the mafuyu wiki!
 
 ## mafuyu の機能
 
-- 投稿の crud ができる簡易DB
+- post の crud ができる簡易DB
 - ユーザー登録もできる
+- 複数の post をまとめた list をつくれる
 - JSON API server
 - （できれば） gRPC も
 
