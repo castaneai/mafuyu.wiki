@@ -21,16 +21,22 @@ Welcome to the mafuyu wiki!
 - metadata
   - title
   - tags
-  - user id
   - created at
   - updated at
 - thumbnail_url
 - pages
+- source
 
 ## Page
 
 - content_url: 画像などのリソースのurl
 - textAnnotations: 文字認識 (cloud vision api)
+
+## Source
+
+- id: 重複しているか判定するための id
+- title
+- url
 
 ## avoid lock-in
 gcpの特定サービス依存にしないように、切替可能にする
