@@ -38,6 +38,9 @@ Welcome to the mafuyu wiki!
 - title
 - url
 
+## Tag alias
+`primary_tag_name => [alias tags, ...]` をdbに保存しておいて、primary tag に置き換える
+
 ## avoid lock-in
 gcpの特定サービス依存にしないように、切替可能にする
 appengine 部分はむずかしそう
