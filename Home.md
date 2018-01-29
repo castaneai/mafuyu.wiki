@@ -9,16 +9,28 @@ Welcome to the mafuyu wiki!
 - （できれば） gRPC も
 - （できれば） gcp (appengine + cloud datastore) で動かす予定だが、gcp以外に差し替えもできるように外側は interface にしておく
 
-## Post interface
+## 検索の種類
+
+- tag search: タグが一致するもののみを検索
+- full-text search: text annotation の全文検索
+
+## Post
 外部バイナリへの参照はすべて url とする
 
-- id
+- id (auto generated)
 - metadata
   - title
   - tags
   - user id
-- thumbnail
+  - created at
+  - updated at
+- thumbnail_url
 - pages
+
+## Page
+
+- content_url: 画像などのリソースのurl
+- textAnnotations: 文字認識 (cloud vision api)
 
 ## avoid lock-in
 gcpの特定サービス依存にしないように、切替可能にする
